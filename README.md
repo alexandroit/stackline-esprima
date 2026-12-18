@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/esprima/)** | **[npm](https://www.npmjs.com/package/@stackline/esprima)** | **[Issues](https://github.com/alexandroit/stackline-esprima/issues)** | **[Repository](https://github.com/alexandroit/stackline-esprima)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
+
+## What's new in 1.0.4
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases reported by `npm audit`.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 1).
 
 ## Why this package?
 
@@ -30,7 +38,7 @@ Esprima project.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/esprima@1.0.3` |
+| Package | `@stackline/esprima@1.0.4` |
 | Node.js runtime | `>=8` |
 | CommonJS / primary entry | `./dist/esprima.js` |
 | Type declarations | `./index.d.ts` |
